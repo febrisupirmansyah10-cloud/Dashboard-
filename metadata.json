@@ -1,0 +1,6 @@
+{
+  "name": "Hutang & Pemasukan",
+  "description": "Aplikasi pencatatan dan kalkulator keuangan untuk menghitung hutang, piutang, dan pemasukan secara akurat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
